@@ -1,0 +1,310 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+
+  background:#f4f4f2;
+
+  color:#2d2d2d;
+
+  min-height:100vh;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  padding:40px;
+}
+
+/* CONTAINER */
+
+.container{
+
+  width:100%;
+
+  max-width:1250px;
+
+  display:grid;
+
+  grid-template-columns:1fr 1fr;
+
+  gap:35px;
+}
+
+/* CARDS */
+
+.form-container,
+.table-container{
+
+  background:#ffffff;
+
+  padding:45px;
+
+  border-radius:24px;
+
+  border:1px solid #e7e7e7;
+
+  box-shadow:
+  0 10px 30px rgba(0,0,0,0.04);
+
+  transition:0.3s;
+}
+
+.form-container:hover,
+.table-container:hover{
+
+  transform:translateY(-4px);
+
+  box-shadow:
+  0 18px 40px rgba(0,0,0,0.06);
+}
+
+/* TITULOS */
+
+.form-container h1,
+.table-container h2{
+
+  font-size:32px;
+
+  font-weight:600;
+
+  margin-bottom:35px;
+
+  color:#111111;
+
+  position:relative;
+}
+
+.form-container h1::after,
+.table-container h2::after{
+
+  content:"";
+
+  width:65px;
+  height:3px;
+
+  background:#b08d57;
+
+  position:absolute;
+
+  left:0;
+  bottom:-12px;
+
+  border-radius:20px;
+}
+
+/* FORM */
+
+form{
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:22px;
+}
+
+/* INPUTS */
+
+input{
+
+  width:100%;
+
+  padding:16px 18px;
+
+  border:1px solid #dcdcdc;
+
+  border-radius:14px;
+
+  background:#fafafa;
+
+  color:#2d2d2d;
+
+  font-size:15px;
+
+  outline:none;
+
+  transition:0.3s;
+}
+
+input:focus{
+
+  border:1px solid #b08d57;
+
+  background:#ffffff;
+
+  box-shadow:
+  0 0 0 4px rgba(176,141,87,0.12);
+}
+
+/* BOTÃO */
+
+button{
+
+  padding:16px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:#111111;
+
+  color:white;
+
+  font-size:15px;
+
+  font-weight:600;
+
+  letter-spacing:0.5px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+button:hover{
+
+  background:#b08d57;
+
+  transform:translateY(-2px);
+}
+
+/* TABELA */
+
+table{
+
+  width:100%;
+
+  border-collapse:collapse;
+
+  overflow:hidden;
+
+  border-radius:18px;
+
+  background:#ffffff;
+}
+
+th,
+td{
+
+  padding:18px;
+
+  text-align:left;
+}
+
+th{
+
+  background:#f7f7f7;
+
+  color:#111111;
+
+  font-size:14px;
+
+  font-weight:600;
+
+  border-bottom:1px solid #ececec;
+}
+
+td{
+
+  color:#444444;
+
+  border-bottom:1px solid #f0f0f0;
+}
+
+tr{
+
+  transition:0.3s;
+}
+
+tr:hover{
+
+  background:#fafafa;
+}
+
+/* BOTÕES DA TABELA */
+
+.edit-btn{
+
+  background:#f5f5f5;
+
+  color:#111111;
+
+  border:1px solid #dddddd;
+
+  padding:10px 14px;
+
+  border-radius:10px;
+
+  margin-right:8px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.edit-btn:hover{
+
+  background:#ececec;
+}
+
+.delete-btn{
+
+  background:#111111;
+
+  color:white;
+
+  border:none;
+
+  padding:10px 14px;
+
+  border-radius:10px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.delete-btn:hover{
+
+  background:#b08d57;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:950px){
+
+  .container{
+
+    grid-template-columns:1fr;
+  }
+
+  body{
+
+    padding:20px;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .form-container,
+  .table-container{
+
+    padding:28px;
+  }
+
+  th,
+  td{
+
+    padding:12px;
+    font-size:14px;
+  }
+
+}
